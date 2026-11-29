@@ -1,0 +1,312 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAVI public project view candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kind",
+    "projects"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "kind": {
+      "enum": [
+        "synthetic",
+        "reviewed_public_candidate"
+      ]
+    },
+    "projects": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repository",
+          "category",
+          "observed_at",
+          "metrics",
+          "launcher_manifest",
+          "launcher_revision"
+        ],
+        "properties": {
+          "repository": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+          },
+          "category": {
+            "enum": [
+              "recomp",
+              "editor",
+              "engineering",
+              "portfolio"
+            ]
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "metrics": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "open_issues",
+              "open_pull_requests",
+              "requirements",
+              "documented_verified",
+              "runtime_evidence_refs",
+              "launcher_settings"
+            ],
+            "properties": {
+              "open_issues": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              },
+              "open_pull_requests": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              },
+              "requirements": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              },
+              "documented_verified": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              },
+              "runtime_evidence_refs": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              },
+              "launcher_settings": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "source",
+                  "revision"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source": {
+                    "enum": [
+                      "github",
+                      "feature_inventory",
+                      "launcher_manifest",
+                      "unavailable"
+                    ]
+                  },
+                  "revision": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "launcher_manifest": {
+            "enum": [
+              "named_inputs",
+              "legacy_game",
+              "not_found",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "launcher_revision": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

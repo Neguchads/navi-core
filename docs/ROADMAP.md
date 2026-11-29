@@ -40,3 +40,8 @@ Recovery, security and licensing gates must be reviewed before adopting in produ
 
 - [ ] Review provisional forms and PR template, native CI, and owner-approved adoption; verify rendering after promotion.
 - [ ] Confirm private security disclosure path and reviewed stable source before expanding the pilot.
+
+## Shared project intelligence (#40)
+
+- [x] Define initial aggregate snapshot contract, fixed catalog and offline prototype with synthetic/privacy regression tests.
+- [ ] Verify CI; review #33/#37 before real data adapters; integrate approved CHAD distribution evidence and public renderer separately.

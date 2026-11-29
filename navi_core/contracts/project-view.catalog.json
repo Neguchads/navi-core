@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "components": [
+    "summary",
+    "metrics",
+    "distribution",
+    "source_links"
+  ],
+  "metrics": {
+    "open_issues": {
+      "source": "github",
+      "label": "Open issues"
+    },
+    "open_pull_requests": {
+      "source": "github",
+      "label": "Open pull requests"
+    },
+    "requirements": {
+      "source": "feature_inventory",
+      "label": "Catalogued requirements"
+    },
+    "documented_verified": {
+      "source": "feature_inventory",
+      "label": "Documented verified"
+    },
+    "runtime_evidence_refs": {
+      "source": "feature_inventory",
+      "label": "Runtime evidence references"
+    },
+    "launcher_settings": {
+      "source": "launcher_manifest",
+      "label": "Declared launcher settings"
+    }
+  }
+}
