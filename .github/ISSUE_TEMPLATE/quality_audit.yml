@@ -1,0 +1,112 @@
+{
+  "name": "Quality audit",
+  "description": "Assess requirements and evidence against a baseline.",
+  "body": [
+    {
+      "type": "checkboxes",
+      "id": "preflight",
+      "attributes": {
+        "label": "Submission checks",
+        "options": [
+          {
+            "label": "I checked existing issues, PRs, and relevant project documentation.",
+            "required": true
+          },
+          {
+            "label": "I removed credentials, personal data, and unauthorized material.",
+            "required": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Context and source",
+        "description": "Identify current behavior, motivation and relevant references."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "baseline",
+      "attributes": {
+        "label": "Baseline",
+        "description": "Revision, version, environment or N/A with reason."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "scope",
+      "attributes": {
+        "label": "Scope and boundaries",
+        "description": "Describe included and excluded work."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "criteria",
+      "attributes": {
+        "label": "Audit criteria",
+        "description": "Standards, controls, sampling and evidence method."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "findings",
+      "attributes": {
+        "label": "Findings",
+        "description": "Separate confirmed findings, hypotheses and unavailable evidence."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "acceptance",
+      "attributes": {
+        "label": "Acceptance criteria",
+        "description": "List observable outcomes; leave all work unchecked until supported by evidence.",
+        "value": "- [ ] Describe a measurable outcome."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "verification",
+      "attributes": {
+        "label": "Verification plan",
+        "description": "List commands, manual checks, expected results and evidence locations. Distinguish planned checks from actual results."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "related",
+      "attributes": {
+        "label": "Traceability and dependencies",
+        "description": "Link requirements, specs, issues, blockers or N/A with rationale."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

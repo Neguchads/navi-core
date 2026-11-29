@@ -34,3 +34,9 @@ Recovery, security and licensing gates must be reviewed before adopting in produ
 - Offline provisioning: explicit reviewed wheel bundle, install/update into new venv, exact-inventory uninstall and real multi-platform installation smoke. External host installation and authentication remain separate.
 
 - Combined reviewed skill retrieval within the AKE context budget; explicit host, license/risk review and exact archive integrity preserved.
+
+
+## CHAD master governance pilot (#38)
+
+- [ ] Review provisional forms and PR template, native CI, and owner-approved adoption; verify rendering after promotion.
+- [ ] Confirm private security disclosure path and reviewed stable source before expanding the pilot.

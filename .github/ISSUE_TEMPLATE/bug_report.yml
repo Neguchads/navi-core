@@ -1,0 +1,89 @@
+{
+  "name": "Bug report",
+  "description": "Report reproducible incorrect behavior.",
+  "body": [
+    {
+      "type": "checkboxes",
+      "id": "preflight",
+      "attributes": {
+        "label": "Submission checks",
+        "options": [
+          {
+            "label": "I checked existing issues, PRs, and relevant project documentation.",
+            "required": true
+          },
+          {
+            "label": "I removed credentials, personal data, and unauthorized material.",
+            "required": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Context and source",
+        "description": "Identify current behavior, motivation and relevant references."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "baseline",
+      "attributes": {
+        "label": "Baseline",
+        "description": "Revision, version, environment or N/A with reason."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "scope",
+      "attributes": {
+        "label": "Scope and boundaries",
+        "description": "Describe included and excluded work."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "reproduction",
+      "attributes": {
+        "label": "Reproduction and comparison",
+        "description": "Minimal steps, expected and observed behavior."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Sanitized evidence",
+        "description": "Logs, images, frequency, affected settings and known limitations."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "related",
+      "attributes": {
+        "label": "Traceability and dependencies",
+        "description": "Link requirements, specs, issues, blockers or N/A with rationale."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

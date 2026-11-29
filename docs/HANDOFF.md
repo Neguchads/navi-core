@@ -39,3 +39,8 @@ Installer follow-up: use docs/INSTALLATION.md; do not overwrite existing environ
 PR #30 consolidates the AKE #29 changes with Intelligence, Control Center, offline provisioning and optional reviewed skill context. Use the final exact combined CI and publication evidence. The isolated #29 macOS runner was queued; do not represent its incomplete CI as passed.
 
 Maintenance: combine Dependabot #2 and #3 on current main; test all platforms, audit dependencies, preserve existing immutable preview release. Experimental live coding benchmark #17 remains unaccepted until its failed model evaluation is resolved; no Nexus certification.
+
+
+## CHAD master governance pilot (#38)
+
+Staged a documentation and intake-only pilot from reviewed merged CHAD commit 7a9968ff853340c2c3e751c387baf2fbcb913766 on development. Existing native gates, NEF, Dependabot and release policies remain unchanged. Security form excluded pending verified disclosure path; no CI outcome claimed at commit time. See CHAD_GOVERNANCE_PILOT.md. Next: review draft PR, current-head CI and GitHub rendering before adoption; revert only these changes if needed.
