@@ -44,3 +44,7 @@ Maintenance: combine Dependabot #2 and #3 on current main; test all platforms, a
 ## CHAD master governance pilot (#38)
 
 Staged a documentation and intake-only pilot from reviewed merged CHAD commit 7a9968ff853340c2c3e751c387baf2fbcb913766 on development. Existing native gates, NEF, Dependabot and release policies remain unchanged. Security form excluded pending verified disclosure path; no CI outcome claimed at commit time. See CHAD_GOVERNANCE_PILOT.md. Next: review draft PR, current-head CI and GitHub rendering before adoption; revert only these changes if needed.
+
+## Shared project intelligence (#40)
+
+Candidate adds a strict aggregate schema and fixed offline view with synthetic fixture, allowlist, tests and adoption map. Branch is based on development; native controls untouched. No real data import, AI generation, public publication or consumer changes. Latest tests require CI evidence. See PROJECT_INTELLIGENCE_VIEW.md and CHAD #9. Roll back by reverting the focused change only.

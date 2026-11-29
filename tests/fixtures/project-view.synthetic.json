@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic",
+  "projects": [
+    {
+      "repository": "example/demo-recomp",
+      "category": "recomp",
+      "observed_at": "2026-11-29T00:00:00Z",
+      "metrics": {
+        "open_issues": {
+          "value": 3,
+          "source": "github",
+          "revision": null
+        },
+        "open_pull_requests": {
+          "value": 1,
+          "source": "github",
+          "revision": null
+        },
+        "requirements": {
+          "value": 12,
+          "source": "feature_inventory",
+          "revision": "1111111111111111111111111111111111111111"
+        },
+        "documented_verified": {
+          "value": 4,
+          "source": "feature_inventory",
+          "revision": "1111111111111111111111111111111111111111"
+        },
+        "runtime_evidence_refs": {
+          "value": null,
+          "source": "unavailable",
+          "revision": null
+        },
+        "launcher_settings": {
+          "value": 6,
+          "source": "launcher_manifest",
+          "revision": "1111111111111111111111111111111111111111"
+        }
+      },
+      "launcher_manifest": "named_inputs",
+      "launcher_revision": "1111111111111111111111111111111111111111"
+    }
+  ]
+}
